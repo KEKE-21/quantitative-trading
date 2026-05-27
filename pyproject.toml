@@ -1,0 +1,44 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qts"
+version = "0.1.0"
+description = "Quantitative Trading System — A-share & US stock backtesting"
+requires-python = ">=3.10"
+dependencies = [
+    "pandas>=2.0",
+    "numpy>=1.24",
+    "pyyaml>=6.0",
+    "akshare>=1.14",
+    "yfinance>=0.2.30",
+    "sqlalchemy>=2.0",
+    "pyarrow>=14.0",
+    "matplotlib>=3.7",
+    "plotly>=5.15",
+    "seaborn>=0.12",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=7.4",
+    "pytest-cov",
+    "black>=24.0",
+    "ruff>=0.3",
+    "jupyterlab>=4.0",
+]
+tushare = ["tushare>=1.4"]
+vectorbt = ["vectorbt>=0.5"]
+
+[tool.black]
+line-length = 100
+target-version = ["py310"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

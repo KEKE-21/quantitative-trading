@@ -1,0 +1,24 @@
+# Core
+pandas>=2.0
+numpy>=1.24
+pyyaml>=6.0
+
+# Data sources
+akshare>=1.14
+yfinance>=0.2.30
+
+# Storage
+sqlalchemy>=2.0
+pyarrow>=14.0
+
+# Web
+flask>=3.0
+
+# Visualization
+matplotlib>=3.7
+plotly>=5.15
+seaborn>=0.12
+
+# Optional
+# tushare>=1.4
+# vectorbt>=0.5
